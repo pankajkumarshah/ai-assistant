@@ -7,7 +7,7 @@ from google import genai
 from google.genai import types
 
 # ================= CONFIG =================
-API_KEY = "AIzaSyCF2ElEY36vDwY5B_x3oWl6sglCwqCA1sw"   # 🔑 Put your Gemini API key here
+API_KEY = "enter ur api"   # 🔑 Put your Gemini API key here
 
 client = genai.Client(api_key=API_KEY)
 
